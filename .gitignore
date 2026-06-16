@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Superpowers brainstorm mockups
+.superpowers/
+
+# Internal design docs
+docs/
+
+# Reference material + scratch tools
+ref/
